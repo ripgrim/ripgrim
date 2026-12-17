@@ -2,7 +2,7 @@
   "user": {
     "login": "ripgrim",
     "public_repos": 108,
-    "followers": 133,
+    "followers": 134,
     "following": 97
   },
   "repos": {
@@ -34,9 +34,9 @@
       "html_url": "https://github.com/ripgrim/ripgrim-com",
       "description": null,
       "language": "TypeScript",
-      "stargazers_count": 2,
+      "stargazers_count": 1,
       "forks_count": 0,
-      "updated_at": "2026-08-21T20:19:19Z",
+      "updated_at": "2026-12-17T01:56:16Z",
       "topics": []
     },
     "lab": {
