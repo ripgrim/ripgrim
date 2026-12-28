@@ -28,17 +28,6 @@
       "updated_at": "2026-11-12T09:42:09Z",
       "topics": []
     },
-    "lab": {
-      "name": "lab",
-      "full_name": "ripgrim/lab",
-      "html_url": "https://github.com/ripgrim/lab",
-      "description": "thank u justin",
-      "language": "TypeScript",
-      "stargazers_count": 1,
-      "forks_count": 0,
-      "updated_at": "2026-11-02T15:46:00Z",
-      "topics": []
-    },
     "ripgrim-com": {
       "name": "ripgrim-com",
       "full_name": "ripgrim/ripgrim-com",
@@ -48,6 +37,17 @@
       "stargazers_count": 1,
       "forks_count": 0,
       "updated_at": "2026-12-17T01:56:16Z",
+      "topics": []
+    },
+    "lab": {
+      "name": "lab",
+      "full_name": "ripgrim/lab",
+      "html_url": "https://github.com/ripgrim/lab",
+      "description": "thank u justin",
+      "language": "TypeScript",
+      "stargazers_count": 1,
+      "forks_count": 0,
+      "updated_at": "2026-11-02T15:46:00Z",
       "topics": []
     }
   }
